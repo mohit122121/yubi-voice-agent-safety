@@ -3,7 +3,10 @@ import json
 import logging
 import os
 import platform
-import resource
+try:
+    import resource
+except ImportError:
+    resource = None
 import sys
 import tempfile
 import time
@@ -101,7 +104,10 @@ def cmd_bench(a):
     print(f"audit+persist     : {a.n} calls in {dt:.2f}s = {a.n / dt:,.0f} calls/s  {dict(stats)}")
     print(f"daily target 100,000 calls = {100000 / 86400:.2f} calls/s average; headroom vs audit+persist = "
           f"{(a.n / dt) / (100000 / 86400):,.0f}x")
-    print(f"peak RSS (parent) = {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024:.0f} MB")
+    if resource is not None:
+         print(f"peak RSS (parent) = {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024:.0f} MB")
+    else:
+        print("peak RSS measurement unavailable on Windows")
     return 0
 
 

@@ -41,5 +41,5 @@ def audit_many(lines: Iterable[str], workers: int = 1, chunksize: int = 256) -> 
     if workers <= 1:
         yield from map(audit_json_line, lines)
         return
-    with mp.get_context("fork").Pool(workers) as pool:
+    with mp.get_context("spawn").Pool(workers) as pool:
         yield from pool.imap(audit_json_line, lines, chunksize)
