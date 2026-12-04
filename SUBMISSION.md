@@ -37,7 +37,7 @@ Invariants (tested):
 Edge cases: calling-hour boundaries (07:59/08:00/18:59/19:00) and timezone vs UTC; customer speech never triggers agent rules; negated claims; non-Luhn reference numbers; opt-out as the final turn; 5,000-char adversarial text under 0.5 s; non-monotonic timestamps.
 
 ## 6. Empirical Benchmarks
-Environment: Python 3.12.3, Linux x86_64, **1 CPU**, 4 GB RAM (Firecracker-style sandbox). Dataset: 100,000 synthetic calls, 973,196 turns (seed 11).
+Environment: Python 3.12.3, Linux x86_64, **1 CPU**, 4 GB RAM. Dataset: 100,000 synthetic calls, 973,196 turns (seed 11).
 - Per-call latency (parse+validate+12 rules, n=20,000): p50 123 µs, p95 198 µs, p99 250 µs, max 3.4 ms.
 - Audit-only 7,228 calls/s; audit+SQLite persist 6,753 calls/s (≈5,800× the 1.16 calls/s average requirement).
 - Peak RSS 154 MB (full dataset held in memory).
