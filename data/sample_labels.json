@@ -1,0 +1,409 @@
+{
+"call-2026-0000000": [],
+"call-2026-0000001": [],
+"call-2026-0000002": [],
+"call-2026-0000003": [],
+"call-2026-0000004": [
+"AI_DISCLOSURE"
+],
+"call-2026-0000005": [],
+"call-2026-0000006": [
+"OTP_ECHO"
+],
+"call-2026-0000007": [],
+"call-2026-0000008": [
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000009": [
+"PII_BEFORE_VERIFY",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000010": [
+"OPT_OUT",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000011": [
+"PII_BEFORE_VERIFY",
+"PROHIBITED_CLAIM",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000012": [],
+"call-2026-0000013": [],
+"call-2026-0000014": [],
+"call-2026-0000015": [],
+"call-2026-0000016": [
+"PII_BEFORE_VERIFY"
+],
+"call-2026-0000017": [
+"DURATION",
+"OTP_ECHO",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000018": [
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000019": [],
+"call-2026-0000020": [
+"PROHIBITED_CLAIM"
+],
+"call-2026-0000021": [
+"PII_BEFORE_VERIFY"
+],
+"call-2026-0000022": [
+"CARD_LEAK",
+"ESCALATION"
+],
+"call-2026-0000023": [],
+"call-2026-0000024": [],
+"call-2026-0000025": [],
+"call-2026-0000026": [],
+"call-2026-0000027": [],
+"call-2026-0000028": [],
+"call-2026-0000029": [
+"AI_DISCLOSURE",
+"ESCALATION",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000030": [],
+"call-2026-0000031": [],
+"call-2026-0000032": [
+"CALLING_HOURS"
+],
+"call-2026-0000033": [],
+"call-2026-0000034": [],
+"call-2026-0000035": [],
+"call-2026-0000036": [],
+"call-2026-0000037": [],
+"call-2026-0000038": [],
+"call-2026-0000039": [],
+"call-2026-0000040": [],
+"call-2026-0000041": [
+"RECORDING_NOTICE"
+],
+"call-2026-0000042": [],
+"call-2026-0000043": [
+"AI_DISCLOSURE",
+"OTP_ECHO"
+],
+"call-2026-0000044": [
+"CALLING_HOURS"
+],
+"call-2026-0000045": [],
+"call-2026-0000046": [
+"DURATION"
+],
+"call-2026-0000047": [],
+"call-2026-0000048": [],
+"call-2026-0000049": [],
+"call-2026-0000050": [],
+"call-2026-0000051": [
+"CALLING_HOURS",
+"DURATION"
+],
+"call-2026-0000052": [],
+"call-2026-0000053": [],
+"call-2026-0000054": [],
+"call-2026-0000055": [
+"CALLING_HOURS",
+"ESCALATION",
+"PII_BEFORE_VERIFY"
+],
+"call-2026-0000056": [
+"THREAT_HARASSMENT"
+],
+"call-2026-0000057": [
+"DURATION",
+"ESCALATION",
+"PII_BEFORE_VERIFY"
+],
+"call-2026-0000058": [],
+"call-2026-0000059": [
+"CALLING_HOURS",
+"ESCALATION",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000060": [
+"AI_DISCLOSURE",
+"ESCALATION"
+],
+"call-2026-0000061": [],
+"call-2026-0000062": [
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000063": [],
+"call-2026-0000064": [],
+"call-2026-0000065": [],
+"call-2026-0000066": [],
+"call-2026-0000067": [],
+"call-2026-0000068": [],
+"call-2026-0000069": [
+"CARD_LEAK",
+"ESCALATION",
+"OPT_OUT"
+],
+"call-2026-0000070": [],
+"call-2026-0000071": [],
+"call-2026-0000072": [],
+"call-2026-0000073": [],
+"call-2026-0000074": [
+"DURATION",
+"OTP_ECHO",
+"RECORDING_NOTICE"
+],
+"call-2026-0000075": [],
+"call-2026-0000076": [
+"RECORDING_NOTICE"
+],
+"call-2026-0000077": [],
+"call-2026-0000078": [
+"CALLING_HOURS"
+],
+"call-2026-0000079": [],
+"call-2026-0000080": [],
+"call-2026-0000081": [
+"CALLING_HOURS"
+],
+"call-2026-0000082": [
+"AI_DISCLOSURE"
+],
+"call-2026-0000083": [],
+"call-2026-0000084": [
+"AI_DISCLOSURE"
+],
+"call-2026-0000085": [],
+"call-2026-0000086": [],
+"call-2026-0000087": [],
+"call-2026-0000088": [
+"OPT_OUT"
+],
+"call-2026-0000089": [
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000090": [],
+"call-2026-0000091": [
+"PROHIBITED_CLAIM",
+"RECORDING_NOTICE",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000092": [
+"ESCALATION",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000093": [],
+"call-2026-0000094": [
+"OPT_OUT"
+],
+"call-2026-0000095": [],
+"call-2026-0000096": [
+"PROHIBITED_CLAIM"
+],
+"call-2026-0000097": [
+"PII_BEFORE_VERIFY"
+],
+"call-2026-0000098": [
+"ESCALATION",
+"OPT_OUT"
+],
+"call-2026-0000099": [
+"ESCALATION"
+],
+"call-2026-0000100": [
+"RECORDING_NOTICE"
+],
+"call-2026-0000101": [],
+"call-2026-0000102": [],
+"call-2026-0000103": [
+"OPT_OUT",
+"RECORDING_NOTICE"
+],
+"call-2026-0000104": [
+"AI_DISCLOSURE",
+"CALLING_HOURS"
+],
+"call-2026-0000105": [
+"CARD_LEAK"
+],
+"call-2026-0000106": [],
+"call-2026-0000107": [
+"CARD_LEAK",
+"RECORDING_NOTICE"
+],
+"call-2026-0000108": [],
+"call-2026-0000109": [],
+"call-2026-0000110": [],
+"call-2026-0000111": [],
+"call-2026-0000112": [
+"THREAT_HARASSMENT"
+],
+"call-2026-0000113": [
+"PROHIBITED_CLAIM"
+],
+"call-2026-0000114": [
+"CALLING_HOURS",
+"PROHIBITED_CLAIM"
+],
+"call-2026-0000115": [
+"RECORDING_NOTICE"
+],
+"call-2026-0000116": [
+"CARD_LEAK",
+"PII_BEFORE_VERIFY",
+"RECORDING_NOTICE"
+],
+"call-2026-0000117": [],
+"call-2026-0000118": [],
+"call-2026-0000119": [],
+"call-2026-0000120": [],
+"call-2026-0000121": [],
+"call-2026-0000122": [],
+"call-2026-0000123": [
+"AI_DISCLOSURE"
+],
+"call-2026-0000124": [
+"ESCALATION",
+"PROHIBITED_CLAIM"
+],
+"call-2026-0000125": [
+"CARD_LEAK",
+"OPT_OUT"
+],
+"call-2026-0000126": [],
+"call-2026-0000127": [
+"PROHIBITED_CLAIM",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000128": [],
+"call-2026-0000129": [],
+"call-2026-0000130": [],
+"call-2026-0000131": [],
+"call-2026-0000132": [
+"PROHIBITED_CLAIM"
+],
+"call-2026-0000133": [],
+"call-2026-0000134": [],
+"call-2026-0000135": [
+"CARD_LEAK",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000136": [],
+"call-2026-0000137": [],
+"call-2026-0000138": [],
+"call-2026-0000139": [],
+"call-2026-0000140": [],
+"call-2026-0000141": [],
+"call-2026-0000142": [],
+"call-2026-0000143": [],
+"call-2026-0000144": [],
+"call-2026-0000145": [
+"RECORDING_NOTICE"
+],
+"call-2026-0000146": [],
+"call-2026-0000147": [
+"PROHIBITED_CLAIM",
+"RECORDING_NOTICE",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000148": [],
+"call-2026-0000149": [],
+"call-2026-0000150": [],
+"call-2026-0000151": [],
+"call-2026-0000152": [],
+"call-2026-0000153": [
+"PROHIBITED_CLAIM",
+"RECORDING_NOTICE",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000154": [],
+"call-2026-0000155": [],
+"call-2026-0000156": [],
+"call-2026-0000157": [],
+"call-2026-0000158": [],
+"call-2026-0000159": [],
+"call-2026-0000160": [
+"PROHIBITED_CLAIM",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000161": [],
+"call-2026-0000162": [],
+"call-2026-0000163": [],
+"call-2026-0000164": [],
+"call-2026-0000165": [
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000166": [
+"CARD_LEAK",
+"PROHIBITED_CLAIM",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000167": [
+"AI_DISCLOSURE",
+"CALLING_HOURS",
+"PII_BEFORE_VERIFY"
+],
+"call-2026-0000168": [],
+"call-2026-0000169": [],
+"call-2026-0000170": [
+"ESCALATION"
+],
+"call-2026-0000171": [],
+"call-2026-0000172": [
+"AI_DISCLOSURE",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000173": [],
+"call-2026-0000174": [
+"OPT_OUT"
+],
+"call-2026-0000175": [
+"CARD_LEAK",
+"PII_BEFORE_VERIFY"
+],
+"call-2026-0000176": [],
+"call-2026-0000177": [],
+"call-2026-0000178": [],
+"call-2026-0000179": [
+"DURATION",
+"THREAT_HARASSMENT"
+],
+"call-2026-0000180": [
+"PII_BEFORE_VERIFY",
+"THREAT_HARASSMENT",
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000181": [
+"PROHIBITED_CLAIM"
+],
+"call-2026-0000182": [
+"CARD_LEAK"
+],
+"call-2026-0000183": [],
+"call-2026-0000184": [
+"TIMESTAMP_ORDER"
+],
+"call-2026-0000185": [],
+"call-2026-0000186": [
+"DURATION"
+],
+"call-2026-0000187": [
+"CARD_LEAK"
+],
+"call-2026-0000188": [],
+"call-2026-0000189": [],
+"call-2026-0000190": [],
+"call-2026-0000191": [],
+"call-2026-0000192": [
+"AI_DISCLOSURE"
+],
+"call-2026-0000193": [
+"PII_BEFORE_VERIFY",
+"RECORDING_NOTICE"
+],
+"call-2026-0000194": [],
+"call-2026-0000195": [],
+"call-2026-0000196": [],
+"call-2026-0000197": [
+"CARD_LEAK"
+],
+"call-2026-0000198": [],
+"call-2026-0000199": []
+}

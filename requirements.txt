@@ -1,0 +1,7 @@
+# Runtime uses the Python standard library only. Test-time dependencies (fully pinned):
+coverage==7.18.0
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+pytest==8.3.4
+pytest-cov==6.0.0
